@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate skill (41 checks)
+        run: python scripts/validate_skill.py
+      - name: Math self-test
+        run: python scripts/cheat_math.py --self-test
+      - name: Pattern scanner self-test
+        run: python scripts/pattern_scan.py --self-test
+      - name: Aim simulation self-test
+        run: python scripts/aim_sim.py --self-test
+      - name: Frida template syntax
+        run: node --check templates/frida_il2cpp.js
+      - name: Repository template checks
+        run: python tests/check_repo.py

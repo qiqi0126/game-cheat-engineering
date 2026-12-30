@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+build/
+build-*/
+templates/third_party/
+*.obj
+*.pdb
+*.exp
+*.lib
+*.dll
+*.exe
+*.sys
+.DS_Store
+Thumbs.db
+.env
+*.log

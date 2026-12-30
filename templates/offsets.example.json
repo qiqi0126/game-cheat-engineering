@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "game": "TARGET_GAME",
+  "process": "TARGET_GAME.exe",
+  "platform": "win64",
+  "world_to_meters": 0.01,
+  "builds": {
+    "1.2.3.4567": {
+      "verified": false,
+      "pe_timestamp": "0x65A1B2C3",
+      "size_of_image": "0x3A00000",
+      "text_sha256": "",
+      "static": {
+        "uworld": {
+          "pattern": "48 8B 05 ?? ?? ?? ?? 48 85 C0 74 ??",
+          "kind": "rip32_mov",
+          "disp_offset": 3,
+          "instr_len": 7,
+          "status": "candidate"
+        },
+        "go_objects": {
+          "pattern": "48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 4C 8B F0",
+          "kind": "lea64",
+          "disp_offset": 3,
+          "instr_len": 7,
+          "status": "candidate"
+        },
+        "entity_list": {
+          "pattern": "48 8B 0D ?? ?? ?? ?? 48 8B 01 48 8B 40 ??",
+          "kind": "rip32_mov",
+          "disp_offset": 3,
+          "instr_len": 7,
+          "status": "placeholder"
+        }
+      },
+      "offsets": {
+        "UWorld.OwningGameInstance": 416,
+        "UGameInstance.LocalPlayers": 56,
+        "UPlayer.PlayerController": 48,
+        "APlayerController.AcknowledgedPawn": 696,
+        "APlayerController.PlayerCameraManager": 704,
+        "APlayerController.PlayerState": 688,
+        "APawn.PlayerState": 680,
+        "ACharacter.Mesh": 640,
+        "APlayerState.TeamNumber": 704,
+        "APlayerState.PlayerNamePrivate": 800,
+        "APlayerCameraManager.CameraCache": 6816,
+        "APlayerCameraManager.DefaultFOV": 6884
+      },
+      "entity": {
+        "list_mode": "actor_array",
+        "list_ptr_offset": 0,
+        "array_data_offset": 0,
+        "array_count_offset": 8,
+        "max_count": 512,
+        "cache_seconds": 0.75,
+        "health_offset": 0,
+        "max_health_offset": 0,
+        "mesh_offset": 0,
+        "root_component_offset": 0
+      },
+      "notes": "All numeric offsets are PLACEHOLDERS until verified against a live build. Replace via SDK dump / pattern scan; set verified=true only after runtime validation."
+    }
+  }
+}

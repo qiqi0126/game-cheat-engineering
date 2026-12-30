@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "general": {
+    "enabled": true,
+    "menuKey": 45,
+    "panicKey": 35,
+    "onlyWhenForeground": true,
+    "maxFrameMs": 50,
+    "debugOverlay": false,
+    "logToFile": false
+  },
+  "esp": {
+    "enabled": true,
+    "teamCheck": true,
+    "showTeammates": false,
+    "maxDistanceMeters": 300.0,
+    "worldToMeters": 0.01,
+    "showBox": true,
+    "showHealth": true,
+    "showDistance": true,
+    "showBones": true,
+    "showName": false,
+    "showWeapon": false,
+    "visibilityCheck": true,
+    "visibilityCacheMs": 150,
+    "offscreenArrows": true,
+    "fontSize": 16,
+    "colors": {
+      "enemy": [255, 90, 70, 255],
+      "enemyHidden": [80, 220, 255, 180],
+      "teammate": [80, 255, 120, 180],
+      "text": [240, 240, 240, 255],
+      "health": [90, 255, 90, 255]
+    }
+  },
+  "aimbot": {
+    "enabled": false,
+    "holdKey": 6,
+    "fovPx": 64.0,
+    "maxDistanceMeters": 250.0,
+    "smooth": 0.35,
+    "ratePerSec": 12.0,
+    "reactionMs": 150.0,
+    "jitterPx": 0.4,
+    "switchPenaltyMs": 200,
+    "stopPx": 2.0,
+    "requireVisible": true,
+    "teamCheck": true,
+    "prediction": false,
+    "projectileSpeed": 0.0,
+    "headshotChance": 0.55,
+    "pixelsToCounts": 1.0,
+    "maxTurnRateDegPerSec": 360.0,
+    "maxActivationsPerMatch": 0
+  },
+  "triggerbot": {
+    "enabled": false,
+    "holdKey": 5,
+    "tolerancePx": 3.0,
+    "delayMsMin": 20,
+    "delayMsMax": 120,
+    "holdMsMin": 30,
+    "holdMsMax": 90,
+    "cooldownMs": 120,
+    "requireVisible": true,
+    "teamCheck": true
+  },
+  "radar": {
+    "enabled": false,
+    "centerX": 180,
+    "centerY": 180,
+    "radiusPx": 150,
+    "rangeMeters": 200.0,
+    "showFov": true,
+    "showHeight": true
+  },
+  "misc": {
+    "speed": { "enabled": false, "holdKey": 118, "multiplier": 1.2 },
+    "godMode": { "enabled": false },
+    "fly": { "enabled": false, "holdKey": 118 },
+    "teleport": { "enabled": false, "cooldownMs": 4000 },
+    "infiniteAmmo": { "enabled": false },
+    "recoilControl": { "enabled": false, "strength": 0.5 }
+  }
+}
